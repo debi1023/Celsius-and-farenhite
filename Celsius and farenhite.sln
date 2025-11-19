@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Celsius and farenhite", "Celsius and farenhite\Celsius and farenhite.csproj", "{FFA92F85-A205-4B88-B98D-1C2F3F56F10E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FFA92F85-A205-4B88-B98D-1C2F3F56F10E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FFA92F85-A205-4B88-B98D-1C2F3F56F10E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FFA92F85-A205-4B88-B98D-1C2F3F56F10E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FFA92F85-A205-4B88-B98D-1C2F3F56F10E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C41EF71A-5912-414D-92DA-59208F3FF91B}
+	EndGlobalSection
+EndGlobal
